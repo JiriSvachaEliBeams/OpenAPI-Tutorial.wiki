@@ -1,5 +1,3 @@
-# Welcome to the OpenAPI-Tutorial wiki!
-
 Here is a complete list of REST APIs used in our facility
 
 ## APIs and all their versions
